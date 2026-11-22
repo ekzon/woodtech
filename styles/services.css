@@ -1,0 +1,173 @@
+/* =========================================================
+   Woodtech — services page
+   ========================================================= */
+
+.services-head {
+  padding-top: 70px;
+  text-align: center;
+}
+
+.services-head__title {
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.17;
+  color: var(--color-text);
+  text-transform: uppercase;
+}
+
+.services-head__text {
+  max-width: 550px;
+  margin: 25px auto 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #999;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 50px;
+}
+
+.service-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  min-height: 254px;
+  background-color: #fff;
+  border: 1px solid var(--color-line);
+}
+
+.service-card__decor {
+  position: absolute;
+  top: 50%;
+  left: -1px;
+  width: 3px;
+  height: 30px;
+  margin-top: -15px;
+  background-color: var(--color-line);
+}
+
+.service-card__body {
+  padding: 36px 35px 34px;
+}
+
+.service-card__title {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.28;
+  color: var(--color-text);
+  text-transform: uppercase;
+}
+
+.service-card__text {
+  max-width: 210px;
+  margin-top: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #7e7e7e;
+}
+
+.service-card__media {
+  position: relative;
+  min-height: 254px;
+}
+
+.service-card__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-card:hover .service-card__title,
+.service-card:focus-within .service-card__title {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.service-card:hover .service-card__decor,
+.service-card:focus-within .service-card__decor {
+  background-color: var(--color-accent);
+}
+
+/* ---------- Bottom request band ---------- */
+.services-cta {
+  margin-top: 70px;
+  padding: 51px 0;
+  text-align: center;
+  background-color: var(--color-bg-soft);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1240px) {
+  .service-card {
+    grid-template-columns: minmax(0, 1fr) 240px;
+  }
+
+  .service-card__body {
+    padding: 32px 28px;
+  }
+
+  .service-card__text {
+    max-width: none;
+  }
+}
+
+@media (max-width: 1140px) {
+  .services-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .service-card {
+    grid-template-columns: minmax(0, 1fr) 320px;
+  }
+
+  .service-card__body {
+    padding: 34px 35px;
+  }
+
+  .service-card__text {
+    max-width: 460px;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-head {
+    padding-top: 48px;
+  }
+
+  .services-grid {
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .services-cta {
+    margin-top: 48px;
+    padding: 36px 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .service-card {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .service-card__media {
+    order: -1;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .service-card__body {
+    padding: 26px 24px 30px;
+  }
+
+  .service-card__text {
+    max-width: none;
+  }
+}

@@ -1,0 +1,105 @@
+/* =========================================================
+   Woodtech — blog post page (Service-Post-Benefit)
+   ========================================================= */
+
+.post-head {
+  padding-top: 70px;
+  text-align: center;
+}
+
+.post-head__title {
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.17;
+  color: var(--color-text);
+  text-transform: uppercase;
+}
+
+.post-head__text {
+  max-width: 550px;
+  margin: 25px auto 0;
+  font-size: var(--fs-base);
+  line-height: 1.5;
+  color: #7e7e7e;
+}
+
+/* ---------- Lead photo with a thin frame ---------- */
+.post-lead {
+  max-width: 930px;
+  margin: 50px auto 0;
+  padding: 15px;
+  background-color: #fff;
+  border: 1px solid var(--color-line);
+}
+
+.post-lead img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 900 / 493;
+  object-fit: cover;
+}
+
+/* ---------- Article body ---------- */
+.post-body {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 740px;
+  margin: 45px auto 70px;
+  font-size: var(--fs-md);
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.post-figure {
+  margin: 5px 0;
+}
+
+.post-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.footer {
+  margin-top: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .post-head {
+    padding-top: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .post-head {
+    padding-top: 48px;
+  }
+
+  .post-head__title {
+    font-size: 22px;
+  }
+
+  .post-lead {
+    margin-top: 32px;
+    padding: 10px;
+  }
+
+  .post-body {
+    gap: 24px;
+    margin: 32px auto 56px;
+    font-size: 15px;
+  }
+
+  .post-figure {
+    margin: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .post-lead {
+    padding: 6px;
+  }
+}

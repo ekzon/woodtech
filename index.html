@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Woodtech — дизайн интерьера из дерева</title>
+  <meta name="description" content="Woodtech — проектирование и создание экологичных интерьеров из дерева. Лучшие проекты, партнёры и новости компании.">
+  <link rel="canonical" href="index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Woodtech">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Woodtech — дизайн интерьера из дерева">
+  <meta property="og:description" content="Woodtech — проектирование и создание экологичных интерьеров из дерева. Лучшие проекты, партнёры и новости компании.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Woodtech — дизайн интерьера из дерева">
+  <meta name="twitter:description" content="Woodtech — проектирование и создание экологичных интерьеров из дерева. Лучшие проекты, партнёры и новости компании.">
+  <meta name="theme-color" content="#171a1a">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="public/images/hero-1.jpg" as="image" imagesrcset="public/images/hero-1-1280.jpg 1280w, public/images/hero-1-1600.jpg 1600w, public/images/hero-1.jpg 1920w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/raleway-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/raleway-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/raleway-500-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-pin" viewBox="0 0 12 16">
+      <path d="M6 2.13C3.88 2.13 2.15 3.85 2.15 5.95c0 .18.09 1.2 1.79 3.78.69 1.03 1.46 2.05 2.11 2.89.45-.58.96-1.26 1.45-1.97 2.28-3.3 2.35-4.56 2.35-4.7 0-2.1-1.73-3.82-3.85-3.82ZM6 0c3.31 0 6 2.67 6 5.95 0 3.26-5.9 10.05-6 10.05S0 9.24 0 5.95C0 2.67 2.69 0 6 0Z"/>
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 9 15">
+      <path d="M7.63 13.83 1.2 7.55a.55.55 0 0 1 0-.79.8.8 0 0 1 1.08 0l6.44 6.29a.55.55 0 0 1 0 .79.8.8 0 0 1-1.09 0Zm0-12.57L1.2 7.55a.55.55 0 0 0 0 .79.8.8 0 0 0 1.08 0L8.72.84a.55.55 0 0 0 0-.79.8.8 0 0 0-1.09 0Z"/>
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 18 18">
+      <path d="M9 15V3M3.8 8.2 9 3l5.2 5.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 16 19">
+      <path d="M8.004 4.994c-2.272 0-4.104 1.817-4.104 4.07 0 2.252 1.832 4.069 4.104 4.069 2.271 0 4.103-1.817 4.103-4.07 0-2.252-1.832-4.069-4.103-4.069Zm0 6.715c-1.468 0-2.668-1.187-2.668-2.646 0-1.46 1.196-2.646 2.668-2.646 1.471 0 2.667 1.187 2.667 2.646 0 1.46-1.2 2.646-2.667 2.646Zm5.228-6.882a.96.96 0 1 1-1.914 0 .96.96 0 0 1 1.914 0Zm2.718.964c-.06-1.272-.354-2.398-1.293-3.326-.936-.928-2.071-1.218-3.353-1.282-1.322-.074-5.283-.074-6.604 0-1.279.06-2.414.35-3.354 1.278-.939.928-1.228 2.055-1.292 3.326-.075 1.31-.075 5.238 0 6.549.06 1.271.353 2.397 1.292 3.325.94.928 2.072 1.219 3.354 1.282 1.321.075 5.282.075 6.604 0 1.282-.06 2.417-.35 3.353-1.282.936-.928 1.229-2.054 1.293-3.325.075-1.31.075-5.235 0-6.545Zm-1.707 7.951a2.71 2.71 0 0 1-1.522 1.508c-1.053.415-3.553.32-4.717.32-1.165 0-3.668.091-4.718-.32a2.71 2.71 0 0 1-1.522-1.508c-.418-1.045-.321-3.524-.321-4.679 0-1.154-.093-3.637.321-4.678a2.71 2.71 0 0 1 1.522-1.509c1.053-.415 3.553-.32 4.718-.32 1.164 0 3.667-.091 4.717.32a2.71 2.71 0 0 1 1.522 1.509c.418 1.044.321 3.524.321 4.678 0 1.155.097 3.637-.321 4.679Z"/>
+    </symbol>
+    <symbol id="i-vk" viewBox="0 6 20 11">
+      <path d="M18.567 6.746c.13-.43 0-.746-.628-.746h-2.077c-.53 0-.773.272-.903.574 0 0-1.058 2.513-2.554 4.142-.483.471-.706.622-.97.622-.13 0-.332-.151-.332-.581V6.746c0-.516-.148-.746-.585-.746H7.252c-.332 0-.53.24-.53.464 0 .488.748.601.826 1.976v3.984c0 .654-.12.774-.385.774-.705 0-2.419-2.523-3.435-5.41-.205-.561-.406-.787-.938-.787H.712C.12 6 0 6.272 0 6.574c0 .536.705 3.2 3.284 6.72C5.002 15.697 7.42 17 9.622 17c1.323 0 1.485-.289 1.485-.787 0-2.297-.12-2.513.543-2.513.307 0 .836.151 2.07 1.31 1.412 1.375 1.644 1.99 2.434 1.99h2.078c.593 0 .892-.289.72-.86-.396-1.2-3.066-3.667-3.186-3.832-.307-.385-.219-.557 0-.9.003-.004 2.539-3.483 2.8-4.662Z"/>
+    </symbol>
+    <symbol id="i-fb" viewBox="0 0 16 17">
+      <path d="M16 8.115a8 8 0 1 0-9.25 7.903v-5.59H4.718V8.115H6.75V6.352c0-2.004 1.194-3.112 3.022-3.112.875 0 1.79.156 1.79.156V5.364H10.55c-.993 0-1.303.617-1.303 1.25v1.501h2.219l-.355 2.313H9.25v5.59A8 8 0 0 0 16 8.116Z"/>
+    </symbol>
+    <symbol id="i-tw" viewBox="0 0 16 13">
+      <path d="M14.355 3.239c.01.142.01.284.01.426 0 4.335-3.299 9.33-9.329 9.33A9.27 9.27 0 0 1 0 11.523c.264.03.518.04.792.04a6.57 6.57 0 0 0 4.071-1.4 3.284 3.284 0 0 1-3.066-2.275 4.13 4.13 0 0 0 1.482-.06A3.278 3.278 0 0 1 .65 4.609v-.041a3.3 3.3 0 0 0 1.482.416A3.284 3.284 0 0 1 1.117.599 9.32 9.32 0 0 0 7.878 4.03a3.284 3.284 0 0 1 5.594-2.994 6.46 6.46 0 0 0 2.081-.792 3.27 3.27 0 0 1-1.441 1.808A6.56 6.56 0 0 0 16 1.543a6.68 6.68 0 0 1-1.645 1.696Z"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero__media">
+        <img class="hero__slide is-active" src="public/images/hero-1.jpg" srcset="public/images/hero-1-1280.jpg 1280w, public/images/hero-1-1600.jpg 1600w, public/images/hero-1.jpg 1920w" sizes="100vw" alt="Интерьер спальни с деревянной кроватью и тёплым светом" width="1260" height="630" fetchpriority="high" decoding="async">
+        <img class="hero__slide" src="public/images/hero-2.jpg" srcset="public/images/hero-2-1280.jpg 1280w, public/images/hero-2-1600.jpg 1600w, public/images/hero-2.jpg 1920w" sizes="100vw" fetchpriority="low" alt="Гостиная с панорамными окнами и отделкой из дерева" width="1260" height="630" decoding="async">
+        <img class="hero__slide" src="public/images/hero-3.jpg" srcset="public/images/hero-3-1280.jpg 1280w, public/images/hero-3-1600.jpg 1600w, public/images/hero-3.jpg 1920w" sizes="100vw" fetchpriority="low" alt="Спальня в древесных тонах с мягким освещением" width="1260" height="630" decoding="async">
+        <img class="hero__slide" src="public/images/hero-4.jpg" srcset="public/images/hero-4-1280.jpg 1280w, public/images/hero-4-1600.jpg 1600w, public/images/hero-4.jpg 1920w" sizes="100vw" fetchpriority="low" alt="Гостиная с деревянными панелями и мягким вечерним светом" width="1260" height="630" decoding="async">
+        <img class="hero__slide" src="public/images/hero-5.jpg" srcset="public/images/hero-5-1280.jpg 1280w, public/images/hero-5-1600.jpg 1600w, public/images/hero-5.jpg 1920w" sizes="100vw" fetchpriority="low" alt="Загородный дом с панорамными окнами и деревянной отделкой" width="1260" height="630" decoding="async">
+      </div>
+
+      <div class="hero__inner container">
+        <header class="topbar">
+          <a class="logo" href="#home" aria-label="Woodtech — на главную">
+            <span class="logo__mark" aria-hidden="true"></span>
+            <span class="logo__text">
+              <span class="logo__name">Woodtech</span>
+              <span class="logo__sub">Architecture</span>
+            </span>
+          </a>
+
+          <nav class="nav" aria-label="Основное меню">
+            <ul class="nav__list">
+              <li><a class="nav__link is-active" href="#home" aria-current="page">Главная</a></li>
+              <li><a class="nav__link" href="projects.html">Проекты</a></li>
+              <li><a class="nav__link" href="services.html">Услуги</a></li>
+              <li><a class="nav__link" href="blog.html">Блог</a></li>
+              <li><a class="nav__link" href="company-about.html">Компания</a></li>
+            </ul>
+          </nav>
+
+          <div class="social social--header" aria-label="Мы в социальных сетях">
+            <a class="social__link" href="#" aria-label="Instagram"><svg class="icon icon--ig"><use href="#i-instagram"/></svg></a>
+            <a class="social__link" href="#" aria-label="ВКонтакте"><svg class="icon icon--vk"><use href="#i-vk"/></svg></a>
+            <a class="social__link" href="#" aria-label="Facebook"><svg class="icon icon--fb"><use href="#i-fb"/></svg></a>
+            <a class="social__link" href="#" aria-label="Twitter"><svg class="icon icon--tw"><use href="#i-tw"/></svg></a>
+          </div>
+
+          <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+          </button>
+
+          <span class="topbar__rule" aria-hidden="true"></span>
+        </header>
+
+        <div class="hero__content">
+          <h1 class="hero__title">Woodhouse</h1>
+          <p class="hero__badge">дизайн на высоком уровне</p>
+          <p class="hero__text">Разработка и реализация красивых интерьеров из дерева ещё никогда не была так доступна. Интерьеры из дерева различной породы сделают ваш дом уютным и тёплым, радуя вас и ваших гостей.</p>
+        </div>
+      </div>
+
+      <div class="hero__slider slider" aria-label="Слайдер проектов">
+        <div class="slider__counter">
+          <span class="slider__current">01</span>
+          <span class="slider__sep" aria-hidden="true"></span>
+          <span class="slider__total">05</span>
+        </div>
+        <div class="slider__bar"><span class="slider__progress"></span></div>
+        <div class="slider__nav">
+          <button class="slider__arrow slider__arrow--prev" type="button" aria-label="Предыдущий слайд">
+            <svg class="icon icon--chevron"><use href="#i-chevron"/></svg>
+          </button>
+          <button class="slider__arrow slider__arrow--next" type="button" aria-label="Следующий слайд">
+            <svg class="icon icon--chevron"><use href="#i-chevron"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" id="mobile-nav">
+        <nav aria-label="Мобильное меню">
+          <ul class="mobile-nav__list">
+            <li><a class="mobile-nav__link is-active" href="#home" aria-current="page">Главная</a></li>
+            <li><a class="mobile-nav__link" href="projects.html">Проекты</a></li>
+            <li><a class="mobile-nav__link" href="services.html">Услуги</a></li>
+            <li><a class="mobile-nav__link" href="blog.html">Блог</a></li>
+            <li><a class="mobile-nav__link" href="company-about.html">Компания</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-nav__socials">
+          <a class="social__link" href="#" aria-label="Instagram"><svg class="icon icon--ig"><use href="#i-instagram"/></svg></a>
+          <a class="social__link" href="#" aria-label="ВКонтакте"><svg class="icon icon--vk"><use href="#i-vk"/></svg></a>
+          <a class="social__link" href="#" aria-label="Facebook"><svg class="icon icon--fb"><use href="#i-fb"/></svg></a>
+          <a class="social__link" href="#" aria-label="Twitter"><svg class="icon icon--tw"><use href="#i-tw"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRUST ================= -->
+    <section class="trust" aria-labelledby="trust-title">
+      <div class="container trust__inner">
+        <div class="trust__content" data-reveal>
+          <h2 class="trust__title" id="trust-title">Нам доверяют</h2>
+          <ul class="trust__stats">
+            <li class="trust__stat"><b>860</b> клиентов по всему миру</li>
+            <li class="trust__stat"><b>23</b> надёжных партнёна</li>
+            <li class="trust__stat"><b>12</b> поставщиков</li>
+            <li class="trust__stat"><b>36</b> лучших франчайзи</li>
+            <li class="trust__stat"><b>108</b> производителей мебели</li>
+            <li class="trust__stat"><b>85</b> сотрудников</li>
+            <li class="trust__stat"><b>38</b> пернатых попугаев</li>
+            <li class="trust__stat"><b>256</b> восьмибитных цветов</li>
+          </ul>
+        </div>
+
+        <div class="trust__aside" data-reveal data-reveal-delay="120">
+          <p class="trust__note">Позвоните нам или оставьте заявку с сайта.<br>Мы перезвоним вам в течение 10 минут.</p>
+          <a class="trust__phone" href="tel:+74992467532">+7 (499) 246-75-32</a>
+          <a class="btn" href="#feedback" data-modal-open="request-modal">Оформить заявку сейчас</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="projects__top">
+          <p class="projects__intro" data-reveal>Представляем вам лучшие проекты, разработанные нашей командой профессионалов с любовью и заботой о клиентах. Портфолио позволит вам выбрать интересующий стиль, цвет дерева, фактуру, дизайн и расположение элементов.</p>
+          <span class="projects__divider" aria-hidden="true"></span>
+          <div class="projects__heading" data-reveal data-reveal-delay="120">
+            <p class="section-label">\\ Лучшие работы</p>
+            <h2 class="section-title section-title--light" id="projects-title">Создаём тёплую атмосферу вашего отдыха</h2>
+          </div>
+        </div>
+
+        <ul class="projects__list">
+          <li class="project-card" data-reveal>
+            <a class="project-card__media" href="project.html" aria-label="Открыть проект «Современная гостиная в древесных тонах»">
+              <img src="public/images/project-1.jpg" alt="Современная гостиная в древесных тонах" width="360" height="200" loading="lazy" decoding="async">
+              <span class="project-card__corners" aria-hidden="true"></span>
+            </a>
+            <div class="project-card__body">
+              <p class="project-card__address">
+                <svg class="icon icon--pin"><use href="#i-pin"/></svg>
+                Санкт-Петербург, Английский Пр.
+              </p>
+              <div class="project-card__title-row">
+                <span class="project-card__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <h3 class="project-card__title"><a href="project.html">Современная гостиная в древесных тонах</a></h3>
+              </div>
+            </div>
+            <span class="project-card__bar" aria-hidden="true"></span>
+          </li>
+
+          <li class="project-card" data-reveal data-reveal-delay="120">
+            <a class="project-card__media" href="project.html" aria-label="Открыть проект «Панорамная чилаут зона для чтения и отдыха»">
+              <img src="public/images/project-2.jpg" alt="Панорамная чилаут зона для чтения и отдыха" width="360" height="200" loading="lazy" decoding="async">
+              <span class="project-card__corners" aria-hidden="true"></span>
+            </a>
+            <div class="project-card__body">
+              <p class="project-card__address">
+                <svg class="icon icon--pin"><use href="#i-pin"/></svg>
+                Москва, Рублево-Успенское Ш.
+              </p>
+              <div class="project-card__title-row">
+                <span class="project-card__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <h3 class="project-card__title"><a href="project.html">Панорамная чилаут зона для чтения и отдыха</a></h3>
+              </div>
+            </div>
+            <span class="project-card__bar" aria-hidden="true"></span>
+          </li>
+
+          <li class="project-card" data-reveal data-reveal-delay="240">
+            <a class="project-card__media" href="project.html" aria-label="Открыть проект «Уютный лофт в светлых древесных тонах»">
+              <img src="public/images/project-3.jpg" alt="Уютный лофт в светлых древесных тонах" width="360" height="200" loading="lazy" decoding="async">
+              <span class="project-card__corners" aria-hidden="true"></span>
+            </a>
+            <div class="project-card__body">
+              <p class="project-card__address">
+                <svg class="icon icon--pin"><use href="#i-pin"/></svg>
+                Москва, На Якиманке
+              </p>
+              <div class="project-card__title-row">
+                <span class="project-card__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <h3 class="project-card__title"><a href="project.html">Уютный лофт в светлых древесных тонах</a></h3>
+              </div>
+            </div>
+            <span class="project-card__bar" aria-hidden="true"></span>
+          </li>
+        </ul>
+
+        <div class="projects__more" data-reveal>
+          <button class="btn" type="button" data-load-more>Показать ещё</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container about__inner">
+        <div class="about__visual" data-reveal>
+          <img src="public/images/about.jpg" srcset="public/images/about-960.jpg 960w, public/images/about.jpg 1910w" sizes="(max-width: 768px) 100vw, 479px" alt="Спальня с деревянной отделкой: отражение в зеркальной двери и приглушённый свет" width="479" height="545" loading="lazy" decoding="async">
+        </div>
+
+        <div class="about__content" data-reveal data-reveal-delay="120">
+          <p class="section-label">\\ Коротко о нас</p>
+          <h2 class="section-title" id="about-title">Проектируем и создаём экологичный комфорт</h2>
+          <span class="about__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <p class="about__lead">В работе мы используем только лучшие материалы на рынке по доступным ценам. Наши специалисты подберут наиболее подходящие породы дерева, специалисты по дизайну разработают готовое решение.</p>
+
+          <div class="about__features">
+            <article class="feature">
+              <img class="feature__icon" src="public/images/icon-leaf.png" alt="" width="50" height="50" loading="lazy" decoding="async">
+              <h3 class="feature__title">Безопасные материалы</h3>
+              <p class="feature__text">Безопасность каждого из используемых материалов подтверждается соответствующим сертификатом европейского стандарта. Мы используем продукцию только проверенных годами брендов.</p>
+              <a class="feature__link" href="services.html">Подробнее</a>
+            </article>
+            <article class="feature">
+              <img class="feature__icon" src="public/images/icon-wood.png" alt="" width="50" height="50" loading="lazy" decoding="async">
+              <h3 class="feature__title">Качественная древесина</h3>
+              <p class="feature__text">В создании неповторимых интерьеров мы используем только качественную, проверенную европейскую древесину, которая будет служить вам долгие годы, сохраняя свои качества и безупречный внешний вид.</p>
+              <a class="feature__link" href="services.html#wood">Подробнее</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARTNERS ================= -->
+    <section class="partners" id="partners" aria-labelledby="partners-title">
+      <div class="partners__bg" aria-hidden="true"></div>
+      <div class="container partners__inner">
+        <h2 class="section-title section-title--light partners__title" id="partners-title" data-reveal>Наши партнёры</h2>
+        <ul class="partners__list">
+          <li class="partner" data-reveal>
+            <span class="partner__logo"><img src="public/images/partner-1.png" alt="Milano Parquet" width="100" height="63" loading="lazy" decoding="async"></span>
+            <p class="partner__text"><b>Milano Parquet S.R.L.</b> Мы заботимся о древесине и тщательно следим за всем производственным процессом.</p>
+          </li>
+          <li class="partner" data-reveal data-reveal-delay="100">
+            <span class="partner__logo"><img src="public/images/partner-2.png" alt="Mazzucato Legnami" width="162" height="48" loading="lazy" decoding="async"></span>
+            <p class="partner__text"><b>Mazzucato Legnami</b> — итальянский производитель древесины, крупнейший лидер рынка в Европе.</p>
+          </li>
+          <li class="partner" data-reveal data-reveal-delay="200">
+            <span class="partner__logo"><img src="public/images/partner-3.png" alt="Andrea Fanfani" width="156" height="42" loading="lazy" decoding="async"></span>
+            <p class="partner__text"><b>Andrea Fanfani</b> создаёт уникальную итальянскую мебель ручной работы, как продолжение вашего интерьера.</p>
+          </li>
+          <li class="partner" data-reveal data-reveal-delay="300">
+            <span class="partner__logo"><img src="public/images/partner-4.png" alt="Angelo Cappellini" width="85" height="64" loading="lazy" decoding="async"></span>
+            <p class="partner__text"><b>Angelo Cappelini</b> воспроизводит мебель ушедших эпох: ампир, барокко, рококо и многие другие.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= BLOG ================= -->
+    <section class="blog" id="blog" aria-labelledby="blog-title">
+      <div class="container">
+        <h2 class="section-title blog__title" id="blog-title" data-reveal>Наш блог</h2>
+
+        <div class="blog-slider" data-blog-slider>
+          <ul class="blog__list" id="blog-list">
+          <li class="blog-card">
+            <a class="blog-card__media" href="blog-post.html" aria-label="Построили потрясающую деревянную лестницу">
+              <img src="public/images/blog-1.jpg" alt="Резная деревянная лестница с фигурой льва" width="330" height="210" loading="lazy" decoding="async">
+              <span class="blog-card__date">12 июля</span>
+            </a>
+            <div class="blog-card__body">
+              <h3 class="blog-card__title"><span class="blog-card__bar" aria-hidden="true"></span><a href="blog-post.html">Построили потрясающую деревянную лестницу</a></h3>
+              <p class="blog-card__text">Один из самых необыкновенных проектов нашей компании - винтовая деревянная лестница в старинном стиле.</p>
+              <a class="blog-card__link" href="blog.html">Читать полностью</a>
+            </div>
+          </li>
+          <li class="blog-card">
+            <a class="blog-card__media" href="blog-post.html" aria-label="Создание деревянной футуристичной спальни">
+              <img src="public/images/blog-2.jpg" alt="Спальня с деревянной отделкой в футуристичном стиле" width="330" height="210" loading="lazy" decoding="async">
+              <span class="blog-card__date">02 июля</span>
+            </a>
+            <div class="blog-card__body">
+              <h3 class="blog-card__title"><span class="blog-card__bar" aria-hidden="true"></span><a href="blog-post.html">Создание деревянной футуристичной спальни</a></h3>
+              <p class="blog-card__text">Создание уникальнейшего проекта - деревянной спальни в футуристичком стиле заняло у команды Woodtech два месяца.</p>
+              <a class="blog-card__link" href="blog.html">Читать полностью</a>
+            </div>
+          </li>
+          <li class="blog-card">
+            <a class="blog-card__media" href="blog-post.html" aria-label="Панорамная чилаут зона: как мы работаем с деревом">
+              <img src="public/images/blog-3.jpg" alt="Панорамная чилаут зона с деревянной отделкой" width="330" height="210" loading="lazy" decoding="async">
+              <span class="blog-card__date">28 июня</span>
+            </a>
+            <div class="blog-card__body">
+              <h3 class="blog-card__title"><span class="blog-card__bar" aria-hidden="true"></span><a href="blog-post.html">Панорамная чилаут зона: как мы работаем с деревом</a></h3>
+              <p class="blog-card__text">Проект, в котором панорамное остекление и тёплые породы дерева создают ощущение загородного отдыха в городе.</p>
+              <a class="blog-card__link" href="blog.html">Читать полностью</a>
+            </div>
+          </li>
+          <li class="blog-card">
+            <a class="blog-card__media" href="blog-post.html" aria-label="Гостиная с деревянными рейками: пять приёмов">
+              <img src="public/images/blog-4.jpg" alt="Гостиная с деревянными рейками и мягкой мебелью" width="330" height="210" loading="lazy" decoding="async">
+              <span class="blog-card__date">15 июня</span>
+            </a>
+            <div class="blog-card__body">
+              <h3 class="blog-card__title"><span class="blog-card__bar" aria-hidden="true"></span><a href="blog-post.html">Гостиная с деревянными рейками: пять приёмов</a></h3>
+              <p class="blog-card__text">Рассказываем, как рейки помогают зонировать пространство, скрыть двери и добавить интерьеру глубину.</p>
+              <a class="blog-card__link" href="blog.html">Читать полностью</a>
+            </div>
+          </li>
+          <li class="blog-card">
+            <a class="blog-card__media" href="blog-post.html" aria-label="Деревянные инсталляции в интерьере">
+              <img src="public/images/blog-5.jpg" alt="Скульптурная инсталляция из дерева" width="330" height="210" loading="lazy" decoding="async">
+              <span class="blog-card__date">03 июня</span>
+            </a>
+            <div class="blog-card__body">
+              <h3 class="blog-card__title"><span class="blog-card__bar" aria-hidden="true"></span><a href="blog-post.html">Деревянные инсталляции в интерьере</a></h3>
+              <p class="blog-card__text">Скульптурный арт-объект из массива стал центром композиции и связал все материалы в гостиной.</p>
+              <a class="blog-card__link" href="blog.html">Читать полностью</a>
+            </div>
+          </li>
+          <li class="blog-card">
+            <a class="blog-card__media" href="blog-post.html" aria-label="Свет и фактура: выбираем породу дерева">
+              <img src="public/images/blog-6.jpg" alt="Светлая комната с деревянной мебелью" width="330" height="210" loading="lazy" decoding="async">
+              <span class="blog-card__date">24 мая</span>
+            </a>
+            <div class="blog-card__body">
+              <h3 class="blog-card__title"><span class="blog-card__bar" aria-hidden="true"></span><a href="blog-post.html">Свет и фактура: выбираем породу дерева</a></h3>
+              <p class="blog-card__text">Разбираем, чем дуб отличается от ясеня и как порода влияет на характер интерьера и его долговечность.</p>
+              <a class="blog-card__link" href="blog.html">Читать полностью</a>
+            </div>
+          </li>
+          <li class="blog-card">
+            <a class="blog-card__media" href="blog-post.html" aria-label="Кабинет, в котором хочется работать">
+              <img src="public/images/blog-7.jpg" alt="Кабинет с панорамным окном и деревянным столом" width="330" height="210" loading="lazy" decoding="async">
+              <span class="blog-card__date">10 мая</span>
+            </a>
+            <div class="blog-card__body">
+              <h3 class="blog-card__title"><span class="blog-card__bar" aria-hidden="true"></span><a href="blog-post.html">Кабинет, в котором хочется работать</a></h3>
+              <p class="blog-card__text">Натуральное дерево, мягкий свет и продуманные сценарии освещения вместо привычного офисного белого.</p>
+              <a class="blog-card__link" href="blog.html">Читать полностью</a>
+            </div>
+          </li>
+          <li class="blog-card">
+            <a class="blog-card__media" href="blog-post.html" aria-label="Дом с панорамным остеклением: проект под ключ">
+              <img src="public/images/blog-8.jpg" alt="Дом с панорамным остеклением и деревянными фасадами" width="330" height="210" loading="lazy" decoding="async">
+              <span class="blog-card__date">27 апреля</span>
+            </a>
+            <div class="blog-card__body">
+              <h3 class="blog-card__title"><span class="blog-card__bar" aria-hidden="true"></span><a href="blog-post.html">Дом с панорамным остеклением: проект под ключ</a></h3>
+              <p class="blog-card__text">Как мы совместили панорамные окна, террасу и деревянные фасады в одном загородном проекте.</p>
+              <a class="blog-card__link" href="blog.html">Читать полностью</a>
+            </div>
+          </li>
+          <li class="blog-card blog-card--all">
+            <a class="blog-card__all" href="blog.html">
+              <img src="public/images/blog-all.jpg" alt="" width="330" height="410" loading="lazy" aria-hidden="true" decoding="async">
+              <span class="blog-card__all-text">Перейти ко всем<br>записям блога</span>
+            </a>
+          </li>
+          </ul>
+
+          <div class="blog__nav" aria-label="Страницы блога">
+            <button class="blog__nav-item is-active" type="button" aria-label="Страница 1 из 3" aria-current="page"></button>
+            <button class="blog__nav-item" type="button" aria-label="Страница 2 из 3"></button>
+            <button class="blog__nav-item" type="button" aria-label="Страница 3 из 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="feedback">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <a class="logo logo--footer" href="#home" aria-label="Woodtech — на главную">
+          <span class="logo__mark" aria-hidden="true"></span>
+          <span class="logo__text">
+            <span class="logo__name">Woodtech</span>
+            <span class="logo__sub">Architecture</span>
+          </span>
+        </a>
+        <h2 class="footer__heading">Коротко о нас</h2>
+        <p class="footer__about">Мы досконально прорабатываем, а затем обсуждаем с нашими клиентами внешний вид каждого изделия. Мы крайне редко повторяемся, ведь мы знаем, что вы цените индивидуальность и не готовы довольствоваться готовыми решениями.</p>
+      </div>
+
+      <nav class="footer__col footer__col--menu" aria-labelledby="footer-menu-title">
+        <h2 class="footer__heading" id="footer-menu-title">Меню</h2>
+        <ul class="footer__menu">
+          <li><a class="is-active" href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="blog-post.html">Блог</a></li>
+          <li><a href="company-about.html">Компания</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col footer__col--services" aria-labelledby="footer-services-title">
+        <h2 class="footer__heading" id="footer-services-title">Услуги</h2>
+        <ul class="footer__menu">
+          <li><a href="services.html#design">Дизайн интерьера</a></li>
+          <li><a href="services.html#projecting">Проектирование</a></li>
+          <li><a href="services.html#wood">Поставка дерева</a></li>
+          <li><a href="services.html#repair">Ремонт</a></li>
+          <li><a href="services.html#concept">Концепт</a></li>
+          <li><a href="services.html#master">Выезд мастера</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col footer__col--social">
+        <h2 class="footer__heading">Мы в соц. сетях</h2>
+        <p class="footer__note">Подпишитесь на нас в социальных сетях, чтобы не пропустить выход новых невероятных проектов, разработанных для наших клиентов по всему миру.</p>
+        <div class="social social--footer">
+          <a class="social__link" href="#" aria-label="Instagram"><svg class="icon icon--ig"><use href="#i-instagram"/></svg></a>
+          <a class="social__link is-active" href="#" aria-label="ВКонтакте"><svg class="icon icon--vk"><use href="#i-vk"/></svg></a>
+          <a class="social__link" href="#" aria-label="Facebook"><svg class="icon icon--fb"><use href="#i-fb"/></svg></a>
+          <a class="social__link" href="#" aria-label="Twitter"><svg class="icon icon--tw"><use href="#i-tw"/></svg></a>
+        </div>
+      </div>
+
+      <button class="to-top" type="button" aria-label="Наверх">
+        <svg class="icon icon--up"><use href="#i-arrow-up"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ================= REQUEST MODAL ================= -->
+  <div class="modal" id="request-modal" data-modal hidden>
+    <div class="modal__overlay" data-modal-close></div>
+
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="request-modal-title">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">
+        <svg class="icon icon--close" viewBox="0 0 14 14" aria-hidden="true">
+          <path d="M1 1l12 12M13 1L1 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <span class="modal__mark" aria-hidden="true"></span>
+      <p class="section-label">\\ Заявка</p>
+      <h2 class="modal__title" id="request-modal-title">Оформить заявку</h2>
+      <p class="modal__text">Оставьте своё имя и телефон — мы перезвоним в течение 10 минут, ответим на вопросы и поможем подобрать решение.</p>
+
+      <form class="modal__form" data-modal-form novalidate aria-describedby="request-status">
+        <label class="visually-hidden" for="request-name">Имя</label>
+        <input class="modal__field" id="request-name" name="name" type="text" placeholder="Имя..." autocomplete="name" required data-modal-autofocus>
+
+        <label class="visually-hidden" for="request-phone">Телефон</label>
+        <input class="modal__field" id="request-phone" name="phone" type="tel" inputmode="tel" placeholder="Телефон..." autocomplete="tel" required>
+
+        <button class="btn modal__submit" type="submit">Отправить заявку</button>
+
+        <p class="modal__status" id="request-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/home.js" defer></script>
+</body>
+</html>
