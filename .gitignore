@@ -1,0 +1,20 @@
+# Публикуется ТОЛЬКО вёрстка: HTML, стили, скрипты, медиа и шрифты.
+# Всё прочее в папке frontend/ в репозиторий не попадает.
+/*
+!/.gitignore
+!/.nojekyll
+!/*.html
+!/robots.txt
+!/assets/
+!/public/
+!/scripts/
+!/styles/
+
+# Временные файлы Office и системный мусор
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+*Zone.Identifier*
+*.Identifier
